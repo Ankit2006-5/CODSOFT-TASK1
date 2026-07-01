@@ -1,0 +1,185 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#333;
+}
+
+header{
+    background:#222;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:#00bfff;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px;
+    background:#444;
+    color:white;
+    flex-wrap:wrap;
+}
+
+.text{
+    max-width:500px;
+}
+
+.text h1{
+    font-size:45px;
+}
+
+.text span{
+    color:#00bfff;
+}
+
+.text h3{
+    margin:15px 0;
+}
+
+.text p{
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.btn{
+    background:#00bfff;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:5px;
+    display:inline-block;
+}
+
+.btn:hover{
+    background:#008ecc;
+}
+
+.image img{
+    width:320px;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,0,0,0.4);
+}
+
+section{
+    padding:60px 40px;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:30px;
+    color:#222;
+}
+
+#about p{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.skills-box{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.skills-box div{
+    background:#00bfff;
+    color:white;
+    padding:15px 30px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.project{
+    background:white;
+    margin:20px auto;
+    max-width:700px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.15);
+}
+
+.resume{
+    text-align:center;
+}
+
+#contact{
+    text-align:center;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.image img{
+    width:250px;
+    margin-top:30px;
+}
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:15px;
+}
+
+nav ul li{
+    margin:10px;
+}
+
+.text h1{
+    font-size:35px;
+}
+
+}
